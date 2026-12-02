@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sci-eng-quest-v82-oblivion-fog-boss';
+const CACHE_NAME = 'sci-eng-quest-v83-lexiquest-boss-prism';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
